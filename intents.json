@@ -1,0 +1,63 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "good afternoon", "is anyone there", "hello support"],
+      "responses": ["Hello! How can I help you today?", "Hi! What can I assist you with?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "that's all", "talk to you later", "have a nice day"],
+      "responses": ["Goodbye! Please reach out if you need anything else.", "Thanks for contacting support. Have a great day!"]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "check my order status", "track my package", "when will my order arrive", "my order has not arrived", "order delivery status", "I want to know about my order"],
+      "responses": ["Sure. What is your order number?", "I can help track it. Please share your order number."]
+    },
+    {
+      "tag": "cancel_order",
+      "patterns": ["cancel my order", "I want to cancel an order", "stop my order", "can I cancel my purchase", "remove my order", "cancel order number"],
+      "responses": ["I can help with that. Please provide the order number you want to cancel.", "Please share your order number so I can check whether it can be cancelled."]
+    },
+    {
+      "tag": "refund",
+      "patterns": ["I need a refund", "how do I get my money back", "refund my purchase", "return and refund", "when will I receive my refund", "refund status"],
+      "responses": ["I can help with a refund. Please provide your order number and the reason for the request.", "Refunds are usually processed after a return is approved. What is your order number?"]
+    },
+    {
+      "tag": "payment_problem",
+      "patterns": ["my payment failed", "payment was declined", "I was charged twice", "billing problem", "card is not working", "cannot complete payment", "payment issue"],
+      "responses": ["Sorry you are having payment trouble. Please check your card details and try again, or use another payment method.", "I can help investigate. Was your payment declined, duplicated, or charged incorrectly?"]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["how much is shipping", "shipping options", "do you ship internationally", "how long does shipping take", "change shipping address", "shipping cost", "delivery areas"],
+      "responses": ["Shipping time and cost depend on your location and the option selected at checkout.", "We offer shipping options at checkout. Which country or region are you asking about?"]
+    },
+    {
+      "tag": "product_information",
+      "patterns": ["tell me about this product", "product details", "is this product available", "what are the features", "do you have this in stock", "product specifications", "which size should I choose"],
+      "responses": ["I can help with product information. Which product are you interested in?", "Please tell me the product name or model and I will help with its details."]
+    },
+    {
+      "tag": "account_problem",
+      "patterns": ["I cannot log in", "forgot my password", "reset my password", "account is locked", "change my email address", "problem with my account", "update account details"],
+      "responses": ["I can help with your account. Try using the password-reset option first; what problem are you seeing?", "Please describe the account issue, such as login, password, or profile details."]
+    },
+    {
+      "tag": "technical_support",
+      "patterns": ["the website is not working", "app keeps crashing", "technical issue", "I found a bug", "page will not load", "error message", "website problem"],
+      "responses": ["Sorry about that. Please describe what happened and any error message you see.", "I can help troubleshoot. What device or browser are you using, and what error do you see?"]
+    },
+    {
+      "tag": "thank_you",
+      "patterns": ["thank you", "thanks", "thanks for your help", "that was helpful", "I appreciate it", "thank you so much"],
+      "responses": ["You're welcome!", "Happy to help! Is there anything else you need?"]
+    }
+  ],
+  "fallback_responses": [
+    "I'm sorry, I didn't understand your question. Could you please rephrase it?",
+    "I’m not quite sure how to help with that. Could you rephrase your question?"
+  ]
+}
